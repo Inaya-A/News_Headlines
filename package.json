@@ -1,0 +1,9 @@
+{
+    "name":"my_app",
+    "version":"1.0.0",
+    "description":"Java Springboot News Healines Fetch API-3c77d6f00e4c426aac6d5595bef95bc4",
+    "main":"app.java",
+    "script":{
+        "start":["node app.js"]
+}
+}
